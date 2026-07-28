@@ -1,0 +1,5 @@
+Child 0 done (pid=10877, ppid=10876)
+Child 2 done (pid=10879, ppid=10876)
+Child 1 done (pid=10878, ppid=10876)
+Parent going to sleep... (pid=10876)
+Parent waking up...

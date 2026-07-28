@@ -1,0 +1,3 @@
+F S   UID     PID    PPID  C PRI  NI ADDR SZ WCHAN  TTY          TIME CMD
+0 S 461230  32172   32154  0  80   0 - 58066 do_wai pts/2    00:00:00 bash
+4 R 461230  33047   32172  0  80   0 - 56437 -      pts/2    00:00:00 ps

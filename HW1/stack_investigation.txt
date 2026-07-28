@@ -1,0 +1,4 @@
+Stack growing direction investigation:
+L1: &local1=0x7ffeb36b636c
+L2: &local2=0x7ffeb36b634c, &x=0x7ffeb36b633c
+L3: &local3=0x7ffeb36b631c, &ptr=0x7ffeb36b6308, ptr=0x7ffeb36b634c, *ptr=200
