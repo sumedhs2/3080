@@ -1,0 +1,25 @@
+00400000-00401000 r--p 00000000 00:35 15                                 /run/user/1000/gvfs/smb-share:domain=iastate,server=xfiles.ece.iastate.edu,share=home,user=sumedhs%40iastate.edu/sumedhs/308/lab7_starter_code-1/vmex2
+00401000-00402000 r-xp 00001000 00:35 15                                 /run/user/1000/gvfs/smb-share:domain=iastate,server=xfiles.ece.iastate.edu,share=home,user=sumedhs%40iastate.edu/sumedhs/308/lab7_starter_code-1/vmex2
+00402000-00403000 r--p 00002000 00:35 15                                 /run/user/1000/gvfs/smb-share:domain=iastate,server=xfiles.ece.iastate.edu,share=home,user=sumedhs%40iastate.edu/sumedhs/308/lab7_starter_code-1/vmex2
+00403000-00404000 r--p 00002000 00:35 15                                 /run/user/1000/gvfs/smb-share:domain=iastate,server=xfiles.ece.iastate.edu,share=home,user=sumedhs%40iastate.edu/sumedhs/308/lab7_starter_code-1/vmex2
+00404000-00405000 rw-p 00003000 00:35 15                                 /run/user/1000/gvfs/smb-share:domain=iastate,server=xfiles.ece.iastate.edu,share=home,user=sumedhs%40iastate.edu/sumedhs/308/lab7_starter_code-1/vmex2
+36a89000-36aaa000 rw-p 00000000 00:00 0                                  [heap]
+7fcc0fa89000-7fcc0fa8c000 rw-p 00000000 00:00 0 
+7fcc0fa8c000-7fcc0fab4000 r--p 00000000 103:05 788179                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7fcc0fab4000-7fcc0fc49000 r-xp 00028000 103:05 788179                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7fcc0fc49000-7fcc0fca1000 r--p 001bd000 103:05 788179                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7fcc0fca1000-7fcc0fca2000 ---p 00215000 103:05 788179                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7fcc0fca2000-7fcc0fca6000 r--p 00215000 103:05 788179                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7fcc0fca6000-7fcc0fca8000 rw-p 00219000 103:05 788179                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7fcc0fca8000-7fcc0fcb5000 rw-p 00000000 00:00 0 
+7fcc0fccc000-7fcc0fcce000 rw-p 00000000 00:00 0 
+7fcc0fcce000-7fcc0fcd0000 r--p 00000000 103:05 786781                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7fcc0fcd0000-7fcc0fcfa000 r-xp 00002000 103:05 786781                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7fcc0fcfa000-7fcc0fd05000 r--p 0002c000 103:05 786781                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7fcc0fd05000-7fcc0fd06000 rw-p 00000000 00:00 0 
+7fcc0fd06000-7fcc0fd08000 r--p 00037000 103:05 786781                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7fcc0fd08000-7fcc0fd0a000 rw-p 00039000 103:05 786781                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffde6fa9000-7ffde6fca000 rw-p 00000000 00:00 0                          [stack]
+7ffde6fd3000-7ffde6fd7000 r--p 00000000 00:00 0                          [vvar]
+7ffde6fd7000-7ffde6fd9000 r-xp 00000000 00:00 0                          [vdso]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

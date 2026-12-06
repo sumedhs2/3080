@@ -11,3 +11,8 @@ Iowa State University coursework in processes, scheduling, synchronization, and 
 | Key-value server coursework | [Project 2](Proj02-starter/) |
 
 Use a Linux development environment and the build instructions or Makefile in each project where available. Coursework directories may include instructor starter material and team contributions.
+
+## Canvas submissions
+
+The [Canvas folder](canvas/) contains introductory C exercises, scheduling and virtual memory code, and a report on process creation and scheduling.
+
