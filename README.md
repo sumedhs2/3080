@@ -1,18 +1,16 @@
-# CPRE 3080 · Operating Systems
+# CPRE 3080: Operating systems in C
 
-Iowa State University coursework in processes, scheduling, synchronization, and systems programming in C.
+This Iowa State course gave me a chance to work directly with the operating-system interfaces that shells, schedulers, and servers depend on. The C shell is the best starting point for the repo.
 
-| Work | Where to look |
+## Projects
+
+| Project | What the code does |
 | --- | --- |
-| Shell and command parsing | [Project 1](Project1/) |
-| Process and thread experiments | [Homework 1](HW1/) |
-| Scheduling | [Lab 4](lab4/) |
-| Condition variables and synchronization | [Lab 6](Lab06/) |
-| Key-value server coursework | [Project 2](Proj02-starter/) |
+| [Shell](Project1/) | Parses commands and wires together built-ins, fork and exec, pipes, and file redirection. |
+| [Processes and threads](HW1/) | Compares multiple processes and threads, and examines process state and stack behavior. |
+| [Scheduling](lab4/scheduling.c) | Implements the lab's scheduling policies and collects results for comparison. |
+| [Synchronization](Lab06/) | Uses small examples to trace missing signals, lost wakeups, and writer starvation. |
+| [Virtual memory](canvas/lab7/) | Explores address translation, paging, and TLB behavior in small C programs. |
+| [Key-value server](Proj02-starter/) | Contains the server, queue, and client-side benchmark code from the course project. |
 
-Use a Linux development environment and the build instructions or Makefile in each project where available. Coursework directories may include instructor starter material and team contributions.
-
-## Canvas submissions
-
-The [Canvas folder](canvas/) contains introductory C exercises, scheduling and virtual memory code, and a report on process creation and scheduling.
-
+On a Unix-like system, run `make -C Project1` to build the shell. The [process lab report](canvas/reports/CPRE3080_Lab2_ReportTemplate.pdf) documents experiments with process creation and scheduling.
